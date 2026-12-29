@@ -124,3 +124,7 @@ mojo run -I . tests/test_mandelbrot.mojo
 - `tests/test_mandelbrot.mojo` — Mojo `TestSuite` unit and integration tests.
 - `assets/` — Pre-rendered SVGA JPEG examples (`mandelbrot_svga.jpg`, `seahorse_svga.jpg`, `elephant_svga.jpg`, and `minibrot_svga.jpg`).
 - `index.html` — GitHub Pages showcase with technical details on Mojo SIMD & GPU acceleration.
+
+---
+
+Licensed under the [Apache License 2.0](LICENSE).
